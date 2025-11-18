@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE files
+.idea/
+*.user
+*.iml
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.exe
+*.bin
